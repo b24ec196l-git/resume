@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Name - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        .resume {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        .left {
+            background: #2c3e50;
+            color: white;
+            padding: 30px;
+        }
+
+        .left h1 {
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .left h3 {
+            margin-top: 25px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ffffff;
+            padding-bottom: 5px;
+            font-size: 16px;
+            letter-spacing: 1px;
+        }
+
+        .left p, .left li {
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .left ul {
+            list-style: none;
+        }
+
+        .right {
+            padding: 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            margin-bottom: 10px;
+            color: #2c3e50;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 5px;
+            font-size: 18px;
+        }
+
+        .job {
+            margin-bottom: 15px;
+        }
+
+        .job h4 {
+            font-size: 16px;
+            color: #333;
+        }
+
+        .job span {
+            font-size: 14px;
+            color: gray;
+        }
+
+        .job p {
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .resume {
+                grid-template-columns: 1fr;
+            }
+
+            .left {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume">
+
+    <!-- Left Column -->
+    <div class="left">
+        <h1>Your Name</h1>
+        <p>Web Developer</p>
+
+        <h3>Contact</h3>
+        <p>Email: your@email.com</p>
+        <p>Phone: +123 456 7890</p>
+        <p>Location: Your City</p>
+
+        <h3>Skills</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Git</li>
+        </ul>
+
+        <h3>Languages</h3>
+        <ul>
+            <li>English</li>
+            <li>Spanish</li>
+        </ul>
+    </div>
+
+    <!-- Right Column -->
+    <div class="right">
+
+        <div class="section">
+            <h2>Profile</h2>
+            <p>
+                Passionate web developer with experience building responsive and user-friendly websites.
+                Strong knowledge of front-end technologies and modern development tools.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Experience</h2>
+
+            <div class="job">
+                <h4>Front-End Developer</h4>
+                <span>Company Name | 2022 - Present</span>
+                <p>
+                    Developed responsive websites, improved UI/UX design,
+                    and collaborated with backend developers to integrate APIs.
+                </p>
+            </div>
+
+            <div class="job">
+                <h4>Intern Web Developer</h4>
+                <span>Another Company | 2021 - 2022</span>
+                <p>
+                    Assisted in website development, fixed bugs,
+                    and optimized website performance.
+                </p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <div class="job">
+                <h4>Bachelor of Computer Science</h4>
+                <span>University Name | 2018 - 2022</span>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
